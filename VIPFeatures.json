@@ -22,6 +22,14 @@
   },
   "GLOBAL": {
     "leaks": [
+            {
+        "title": "BONUS-PASS-22",
+        "subtitle": "GLOBAL",
+        "description": "DO NOT USE MAIN ID",
+        "date": "VIP",
+        "url": "https:\/\/github.com\/BYSHAHBAJ\/Devs\/releases\/download\/FILES\/hi.sav",
+        "fileName": "game_patch_4.7.0.21793.pak"
+      },
       {
         "title": "261128-NEW",
         "subtitle": "GLOBAL",
